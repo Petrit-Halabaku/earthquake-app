@@ -8,7 +8,7 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "pretest": "esbuild src/data/quakeUtils.ts --bundle --format=esm --platform=node --outfile=tests/_utils.mjs",
-    "test": "node --test 'tests/*.test.mjs'",
+    "test": "node --test",
     "generate:landdots": "node scripts/generate-land-dots.mjs"
   },
   "dependencies": {
